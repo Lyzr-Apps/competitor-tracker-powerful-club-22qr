@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Input", "nodeCategory": "input"},
+    {"id": "report_orchestrator", "type": "Agent", "label": "Report Orchestrator", "nodeCategory": "agent"},
+    {"id": "web_product_agent", "type": "Agent", "label": "Web & Product Research", "nodeCategory": "agent"},
+    {"id": "social_sentiment_agent", "type": "Agent", "label": "Social & Sentiment Research", "nodeCategory": "agent"},
+    {"id": "news_press_agent", "type": "Agent", "label": "News & Press Research", "nodeCategory": "agent"},
+    {"id": "deep_dive_agent", "type": "Agent", "label": "Competitor Deep Dive", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Report Output", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "report_orchestrator"},
+    {"source": "report_orchestrator", "target": "web_product_agent"},
+    {"source": "report_orchestrator", "target": "social_sentiment_agent"},
+    {"source": "report_orchestrator", "target": "news_press_agent"},
+    {"source": "input_node", "target": "deep_dive_agent"},
+    {"source": "report_orchestrator", "target": "output_node"},
+    {"source": "deep_dive_agent", "target": "output_node"}
+  ]
+}

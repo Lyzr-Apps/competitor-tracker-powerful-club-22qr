@@ -1,0 +1,194 @@
+{
+  "agent_name": "Report Orchestrator",
+  "agent_id": "69a2719fd6fa89687c20af3b",
+  "description": "Coordinates research sub-agents across web, social, and news dimensions; aggregates findings into a structured weekly strategic report with trend analysis and actionable insights",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "report_date": "string",
+    "competitors_analyzed": [
+      "string"
+    ],
+    "executive_summary": "string",
+    "sections": {
+      "product_features": {
+        "findings": [
+          {
+            "competitor": "string",
+            "finding": "string",
+            "impact": "string",
+            "evidence": "string"
+          }
+        ],
+        "trend_direction": "string",
+        "key_takeaway": "string"
+      },
+      "marketing_messaging": {
+        "findings": [
+          {
+            "competitor": "string",
+            "finding": "string",
+            "impact": "string",
+            "evidence": "string"
+          }
+        ],
+        "trend_direction": "string",
+        "key_takeaway": "string"
+      },
+      "content_strategy": {
+        "findings": [
+          {
+            "competitor": "string",
+            "finding": "string",
+            "impact": "string",
+            "evidence": "string"
+          }
+        ],
+        "trend_direction": "string",
+        "key_takeaway": "string"
+      },
+      "social_engagement": {
+        "findings": [
+          {
+            "competitor": "string",
+            "finding": "string",
+            "impact": "string",
+            "evidence": "string"
+          }
+        ],
+        "trend_direction": "string",
+        "key_takeaway": "string"
+      },
+      "news_press": {
+        "findings": [
+          {
+            "competitor": "string",
+            "finding": "string",
+            "impact": "string",
+            "evidence": "string"
+          }
+        ],
+        "trend_direction": "string",
+        "key_takeaway": "string"
+      },
+      "customer_feedback": {
+        "findings": [
+          {
+            "competitor": "string",
+            "finding": "string",
+            "impact": "string",
+            "evidence": "string"
+          }
+        ],
+        "trend_direction": "string",
+        "key_takeaway": "string"
+      }
+    },
+    "trend_analysis": "string",
+    "strategic_recommendations": [
+      {
+        "recommendation": "string",
+        "priority": "string",
+        "rationale": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "report_date": "sample string",
+    "competitors_analyzed": [
+      "sample string"
+    ],
+    "executive_summary": "sample string",
+    "sections": {
+      "product_features": {
+        "findings": [
+          {
+            "competitor": "sample string",
+            "finding": "sample string",
+            "impact": "sample string",
+            "evidence": "sample string"
+          }
+        ],
+        "trend_direction": "sample string",
+        "key_takeaway": "sample string"
+      },
+      "marketing_messaging": {
+        "findings": [
+          {
+            "competitor": "sample string",
+            "finding": "sample string",
+            "impact": "sample string",
+            "evidence": "sample string"
+          }
+        ],
+        "trend_direction": "sample string",
+        "key_takeaway": "sample string"
+      },
+      "content_strategy": {
+        "findings": [
+          {
+            "competitor": "sample string",
+            "finding": "sample string",
+            "impact": "sample string",
+            "evidence": "sample string"
+          }
+        ],
+        "trend_direction": "sample string",
+        "key_takeaway": "sample string"
+      },
+      "social_engagement": {
+        "findings": [
+          {
+            "competitor": "sample string",
+            "finding": "sample string",
+            "impact": "sample string",
+            "evidence": "sample string"
+          }
+        ],
+        "trend_direction": "sample string",
+        "key_takeaway": "sample string"
+      },
+      "news_press": {
+        "findings": [
+          {
+            "competitor": "sample string",
+            "finding": "sample string",
+            "impact": "sample string",
+            "evidence": "sample string"
+          }
+        ],
+        "trend_direction": "sample string",
+        "key_takeaway": "sample string"
+      },
+      "customer_feedback": {
+        "findings": [
+          {
+            "competitor": "sample string",
+            "finding": "sample string",
+            "impact": "sample string",
+            "evidence": "sample string"
+          }
+        ],
+        "trend_direction": "sample string",
+        "key_takeaway": "sample string"
+      }
+    },
+    "trend_analysis": "sample string",
+    "strategic_recommendations": [
+      {
+        "recommendation": "sample string",
+        "priority": "sample string",
+        "rationale": "sample string"
+      }
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

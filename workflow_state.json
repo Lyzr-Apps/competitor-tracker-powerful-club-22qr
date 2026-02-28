@@ -1,0 +1,32 @@
+{
+  "agents": {
+    "report_orchestrator": {
+      "agent_id": "69a2719fd6fa89687c20af3b",
+      "type": "manager",
+      "file_output": true
+    },
+    "web_product_agent": {
+      "agent_id": "69a2717099680de146f8c163",
+      "type": "sub-agent"
+    },
+    "social_sentiment_agent": {
+      "agent_id": "69a2717000b22915dd81e10f",
+      "type": "sub-agent"
+    },
+    "news_press_agent": {
+      "agent_id": "69a271706095bea2cef471dd",
+      "type": "sub-agent"
+    },
+    "deep_dive_agent": {
+      "agent_id": "69a271a000b22915dd81e111",
+      "type": "independent"
+    }
+  },
+  "schedule": {
+    "schedule_id": "69a271aa25d4d77f732f108f",
+    "agent_id": "69a2719fd6fa89687c20af3b",
+    "cron_expression": "0 8 * * 1",
+    "timezone": "America/New_York",
+    "is_active": false
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "agent_name": "Competitor Deep Dive Agent",
+  "agent_id": "69a271a000b22915dd81e111",
+  "description": "Performs an immediate, focused analysis of a single competitor across all six tracking dimensions when triggered on-demand by the user",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "competitor_name": "string",
+    "analysis_date": "string",
+    "product_features": {
+      "findings": [
+        {
+          "finding": "string",
+          "evidence": "string",
+          "significance": "string"
+        }
+      ],
+      "strengths": "string",
+      "weaknesses": "string",
+      "summary": "string"
+    },
+    "marketing_messaging": {
+      "findings": [
+        {
+          "finding": "string",
+          "evidence": "string",
+          "significance": "string"
+        }
+      ],
+      "strengths": "string",
+      "weaknesses": "string",
+      "summary": "string"
+    },
+    "content_strategy": {
+      "findings": [
+        {
+          "finding": "string",
+          "evidence": "string",
+          "significance": "string"
+        }
+      ],
+      "strengths": "string",
+      "weaknesses": "string",
+      "summary": "string"
+    },
+    "social_engagement": {
+      "findings": [
+        {
+          "finding": "string",
+          "evidence": "string",
+          "significance": "string"
+        }
+      ],
+      "strengths": "string",
+      "weaknesses": "string",
+      "summary": "string"
+    },
+    "news_press": {
+      "findings": [
+        {
+          "finding": "string",
+          "evidence": "string",
+          "significance": "string"
+        }
+      ],
+      "strengths": "string",
+      "weaknesses": "string",
+      "summary": "string"
+    },
+    "customer_feedback": {
+      "findings": [
+        {
+          "finding": "string",
+          "evidence": "string",
+          "significance": "string"
+        }
+      ],
+      "strengths": "string",
+      "weaknesses": "string",
+      "summary": "string"
+    },
+    "overall_assessment": "string",
+    "strategic_recommendations": [
+      {
+        "recommendation": "string",
+        "priority": "string",
+        "rationale": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "competitor_name": "sample string",
+    "analysis_date": "sample string",
+    "product_features": {
+      "findings": [
+        {
+          "finding": "sample string",
+          "evidence": "sample string",
+          "significance": "sample string"
+        }
+      ],
+      "strengths": "sample string",
+      "weaknesses": "sample string",
+      "summary": "sample string"
+    },
+    "marketing_messaging": {
+      "findings": [
+        {
+          "finding": "sample string",
+          "evidence": "sample string",
+          "significance": "sample string"
+        }
+      ],
+      "strengths": "sample string",
+      "weaknesses": "sample string",
+      "summary": "sample string"
+    },
+    "content_strategy": {
+      "findings": [
+        {
+          "finding": "sample string",
+          "evidence": "sample string",
+          "significance": "sample string"
+        }
+      ],
+      "strengths": "sample string",
+      "weaknesses": "sample string",
+      "summary": "sample string"
+    },
+    "social_engagement": {
+      "findings": [
+        {
+          "finding": "sample string",
+          "evidence": "sample string",
+          "significance": "sample string"
+        }
+      ],
+      "strengths": "sample string",
+      "weaknesses": "sample string",
+      "summary": "sample string"
+    },
+    "news_press": {
+      "findings": [
+        {
+          "finding": "sample string",
+          "evidence": "sample string",
+          "significance": "sample string"
+        }
+      ],
+      "strengths": "sample string",
+      "weaknesses": "sample string",
+      "summary": "sample string"
+    },
+    "customer_feedback": {
+      "findings": [
+        {
+          "finding": "sample string",
+          "evidence": "sample string",
+          "significance": "sample string"
+        }
+      ],
+      "strengths": "sample string",
+      "weaknesses": "sample string",
+      "summary": "sample string"
+    },
+    "overall_assessment": "sample string",
+    "strategic_recommendations": [
+      {
+        "recommendation": "sample string",
+        "priority": "sample string",
+        "rationale": "sample string"
+      }
+    ]
+  }
+}
